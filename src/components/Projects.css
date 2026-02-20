@@ -1,0 +1,122 @@
+.projects__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.projects__card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 36px;
+    position: relative;
+    overflow: hidden;
+    transition: all var(--transition-base);
+}
+
+.projects__card:hover {
+    border-color: var(--border-hover);
+    box-shadow: var(--shadow-glow);
+}
+
+.projects__card-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+}
+
+.projects__card-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.projects__card-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: var(--bg-primary);
+    flex-shrink: 0;
+}
+
+.projects__card-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.projects__card-role {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.projects__card-desc {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+.projects__features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    margin-bottom: 24px;
+}
+
+.projects__feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.projects__feature-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--vivid-tangerine);
+    flex-shrink: 0;
+}
+
+.projects__card-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.projects__tech-tag {
+    padding: 5px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--vivid-tangerine);
+    transition: all var(--transition-fast);
+}
+
+.projects__tech-tag:hover {
+    background: rgba(247, 127, 0, 0.08);
+    border-color: var(--vivid-tangerine);
+}
+
+@media (max-width: 768px) {
+    .projects__card {
+        padding: 24px 20px;
+    }
+
+    .projects__features {
+        grid-template-columns: 1fr;
+    }
+}
